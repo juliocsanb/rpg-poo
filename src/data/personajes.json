@@ -1,0 +1,202 @@
+[
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Artorias el Caminante del Abismo"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Seath el Descamado"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Pharis"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Reah de Thorolund"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Solaire de Astora"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Big Hat Logan"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Hawkeye Gough"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Irina de Carim"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Ornstein el Asesino de Dragones"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Smough el Verdugo"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Gwyn Senor de la Ceniza"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Quelana de Izalith"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Ciaran la Espada del Senor"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Anastacia de Astora"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Manus Padre del Abismo"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Aldia Erudito del Primer Pecado"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Alonne Archer"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Maiden in Black"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Sir Alonne"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Vendrick Hueco"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Cazador de Oolacile"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Emerald Herald"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Fume Knight"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Nashandra"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Caballero Plateado Arquero"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Rosabeth de Melfia"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Pontiff Sulyvahn"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Yuria de Londor"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Anri de Astora"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Irina de Lothric"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Abyss Watcher"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Crystal Sage"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Leonhard el Dedo Anular"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Fire Keeper"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Nameless King"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Oceiros el Rey Consumido"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Greirat del Asentamiento"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Karla"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Lorian Principe Anciano"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Lothric Principe Joven"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Sirris de los Reinos sin Sol"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Filianore"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Gael el Caballero Esclavo"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Friede"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Millwood Knight Archer"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Shira Caballero de Filianore"
+  },
+  {
+    "tipo": "GUERRERO",
+    "nombre": "Havel la Roca"
+  },
+  {
+    "tipo": "MAGO",
+    "nombre": "Dusk de Oolacile"
+  },
+  {
+    "tipo": "ARQUERO",
+    "nombre": "Gough Ojo de Halcon"
+  },
+  {
+    "tipo": "CURANDERO",
+    "nombre": "Oswald de Carim"
+  }
+]
